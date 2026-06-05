@@ -1,0 +1,13 @@
+services:
+  speculos:
+    image: ghcr.io/ledgerhq/speculos:latest
+    command: >
+      apps/ethereum.elf
+      --model nanox
+      --display headless
+      --api-port 5000
+      --vnc-port 41000
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./speculos/apps:/speculos/apps

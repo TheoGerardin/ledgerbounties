@@ -1,0 +1,29 @@
+{
+  "name": "ledger-agent-stack-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI agent that turns natural language into Ledger-signed transactions, built on the Ledger Agent Stack (DMK).",
+  "scripts": {
+    "speculos": "docker compose up",
+    "connect": "tsx src/01-connect.ts",
+    "sign": "tsx src/02-sign.ts",
+    "agent": "tsx src/03-agent.ts",
+    "demo": "tsx src/demo.ts",
+    "selftest": "tsx src/selftest.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.101.0",
+    "@ledgerhq/device-management-kit": "^1.5.1",
+    "@ledgerhq/device-signer-kit-ethereum": "^1.16.0",
+    "@ledgerhq/device-transport-kit-speculos": "^1.2.1",
+    "ethers": "^6.16.0",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
